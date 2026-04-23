@@ -14,3 +14,37 @@
 
 Segunda actualización del proyecto para el TP1.
 
+
+
+\## Definición del problema
+
+El proyecto busca organizar el flujo de trabajo de desarrollo utilizando herramientas de control de versiones para asegurar la integridad del código.
+
+
+
+\## Objetivo General
+
+Implementar un repositorio Git para la gestión eficiente de documentos y código fuente.
+
+
+
+\## Objetivos Específicos
+
+\* Configurar correctamente el entorno local de Git.
+
+\* Vincular el repositorio local con un servidor remoto en GitHub.
+
+\* Mantener un historial de cambios claro mediante mensajes de commit descriptivos.
+
+
+
+\## Beneficiarios
+
+Estudiantes y docentes de la institución IES7.
+
+
+
+\## Alcance del proyecto
+
+Este proyecto abarca la configuración inicial, creación de archivos Markdown y sincronización con la nube.
+
