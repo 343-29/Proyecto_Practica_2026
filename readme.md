@@ -57,3 +57,13 @@ Este proyecto abarca la configuración inicial, creación de archivos Markdown y
 - Requisitos generales tener una computadora, acceso a internet, tener cuenta de GitHub y tener instalado Git
 - Requisitos funcionales Permite crear un repositorio local, subir archivos a GitHub. registrar cambios mediante commits, sincronizar repositorio local con remoto y mantener historial de versiones
 
+## Script de Cálculo de Edad
+Se desarrolló un script en Python para calcular la edad automáticamente.
+
+### Cómo ejecutarlo:
+1. Asegúrate de tener Python instalado.
+2. Abre la terminal en esta carpeta.
+3. Ejecuta el comando: `python edad.py`
+
+[Click aquí para ver el script](./edad.py)
+
