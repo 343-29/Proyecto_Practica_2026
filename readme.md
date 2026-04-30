@@ -50,10 +50,10 @@ Este proyecto abarca la configuración inicial, creación de archivos Markdown y
 
 ## Cronograma de actividades
 ## Estudio de factibilidad
-- Técnica
-- Económica
-- Operativa
+- Técnica Git Bash Python
+- Económica software gratuito
+- Operativa es facil de hacer y de manejar
 ## Requerimientos Funcionales
-- Requisitos generales
-- Requisitos funcionales
+- Requisitos generales tener una computadora, acceso a internet, tener cuenta de GitHub y tener instalado Git
+- Requisitos funcionales Permite crear un repositorio local, subir archivos a GitHub. registrar cambios mediante commits, sincronizar repositorio local con remoto y mantener historial de versiones
 
