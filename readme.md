@@ -48,3 +48,12 @@ Estudiantes y docentes de la institución IES7.
 
 Este proyecto abarca la configuración inicial, creación de archivos Markdown y sincronización con la nube.
 
+## Cronograma de actividades
+## Estudio de factibilidad
+- Técnica
+- Económica
+- Operativa
+## Requerimientos Funcionales
+- Requisitos generales
+- Requisitos funcionales
+
