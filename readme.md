@@ -67,3 +67,60 @@ Se desarrolló un script en Python para calcular la edad automáticamente.
 
 [Click aquí para ver el script](./edad.py)
 
+## Diseño del proyecto
+El proyecto fue organizado utilizando una estructura simple de archivos y carpetas para facilitar el manejo del repositorio en GitHub.  
+Se utilizó un archivo README.md para documentar la información del proyecto y un script en Python para el cálculo automático de edad.  
+
+## Modelo de datos
+
+### Datos de entrada
+- Año de nacimiento ingresado por el usuario.
+- Archivos agregados al repositorio Git.
+
+### Datos internos
+- Calculo automatico de la edad.
+- Registro de cambios realizados mediante commits.
+
+### Datos de salida
+- Edad calculada mostrada en pantalla.
+- Historial de versiones almacenado en GitHub.
+
+## Base de datos
+Este proyecto no utiliza una base de datos, ya que se basa en archivos locales y control de versiones mediante Git y GitHub.
+
+## Dependencias
+- Python
+- Git
+- Git Bash
+- Cuenta de GitHub
+- Conexion a Internet
+
+## Software (herramientas)
+- Git
+- GitHub
+- Visual Studio Code
+- Python
+
+## Procedimientos de instalacion
+1. Instalar Git en la computadora.
+2. Crear una cuenta en GitHub.
+3. Instalar Python.
+4. Instalar Visual Studio Code.
+5. Clonar o crear el repositorio del proyecto.
+6. Ejecutar Git Bash dentro de la carpeta del proyecto.
+
+## Procedimientos de testing
+1. Ejecutar el script edad.py.
+2. Ingresar un año de nacimiento.
+3. Verificar que la edad calculada sea correcta.
+4. Comprobar que los cambios realizados se reflejen en GitHub mediante git push.
+5. Verificar el historial de cambios usando git log.
+
+## Comando git branch -D
+
+El comando `git branch -D` se utiliza para eliminar una rama de Git de manera forzada.
+
+### Sintaxis
+
+```bash
+git branch -D nombre-rama
